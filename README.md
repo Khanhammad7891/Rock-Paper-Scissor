@@ -12,17 +12,24 @@ Python 3 (3.7 or above)
 No extra libraries required (uses built-in modules like random)
 
 📥 Installation Steps
+
 1️⃣ Download the project file (Python script)
+
 2️⃣ Make sure Python is installed on your system
+
 3️⃣ Open the file in IDLE, VS Code, or any Python IDE
 
 ▶ How to Run the Game
 Run the Python file:
 
 bash
+
 Copy
+
 Edit
+
 python rock_paper_scissors.py
+
 Choose one option: Rock, Paper, or Scissors
 
 The computer will make a random choice

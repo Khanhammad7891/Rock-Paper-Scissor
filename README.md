@@ -7,6 +7,7 @@ The player chooses Rock, Paper, or Scissors, and the computer randomly selects o
 The winner is decided based on the well-known game rules.
 
 🛠 Requirements
+
 Python 3 (3.7 or above)
 
 No extra libraries required (uses built-in modules like random)

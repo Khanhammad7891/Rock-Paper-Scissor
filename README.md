@@ -37,6 +37,7 @@ The computer will make a random choice
 The winner will be displayed on the screen
 
 📜 Game Rules
+
 Rock beats Scissors
 
 Scissors beats Paper
@@ -45,8 +46,14 @@ Paper beats Rock
 
 If both choose the same option → It's a draw
 
+
 📚 Features
+
 ✅ Simple and easy to play
+
 ✅ Randomized computer moves
+
 ✅ Instant result display
+
 ✅ Beginner-friendly Python code
+
